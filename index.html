@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>01 Janvier • Joyeux Anniversaire Dorcas</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,500;0,9..144,700;1,9..144,500&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="dodo.css" />
+</head>
+<body>
+  <canvas id="confettiCanvas"></canvas>
+  <div class="ambient-layer" aria-hidden="true"></div>
+
+  <main class="shell">
+    <!-- HERO ÉDITORIAL (SANS COMPTE À REBOURS) -->
+    <header class="hero">
+      <div class="hero-meta">
+        <span class="pill">01 JANVIER</span>
+        <span class="pill soft">MA PETITE SŒUR</span>
+      </div>
+
+      <h1 class="hero-title">
+        Mbumangani<br />
+        <span>Kiamena Dorcas</span>
+      </h1>
+
+      <p class="hero-lead">
+        Nouvelle année, nouveau chapitre, même lumière. Que ce 1er janvier
+        t'ouvre les plus belles portes et garde ton sourire intact.
+      </p>
+
+      <div class="cta-row">
+        <button class="btn-gold" id="celebrateBtn" type="button">Célébrer • Confettis</button>
+        <button class="btn-line" id="soundBtn" type="button">Activer le son</button>
+        <a class="btn-line" href="#photos-stage">Voir les photos</a>
+      </div>
+    </header>
+
+    <!-- ESPACE VIDÉO LOCALE (AUTOPLAY) -->
+    <section class="panel video-panel" id="video-stage">
+      <div class="panel-head">
+        <div>
+          <p class="eyebrow">CHANSON &amp; VIDÉO • MP4 LOCAL</p>
+          <h2>Nana Fofie &amp; Warren Saada — Love</h2>
+        </div>
+        <span class="tag-chip" id="audioBadge">Lecture auto</span>
+      </div>
+
+      <div class="player-frame">
+        <video
+          id="localVideo"
+          controls
+          autoplay
+          playsinline
+          loop
+          preload="auto"
+          poster="media/dorcas-poster.jpg"
+        >
+          <source src="nana.mp4" type="video/mp4" />
+          Ton navigateur ne prend pas en charge la lecture vidéo HTML5.
+        </video>
+
+        <div class="video-fallback" id="videoFallback" hidden>
+          <strong>Vidéo locale introuvable</strong>
+          <p>
+            Dépose ton fichier dans <code>media/dorcas-love.mp4</code> puis recharge la page.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- ESPACE PHOTOS (POSTAT / SOUVENIRS) -->
+    <section class="panel photos-panel" id="photos-stage">
+      <div class="panel-head">
+        <div>
+          <p class="eyebrow">POSTAT &amp; SOUVENIRS</p>
+          <h2>Galerie de Dorcas</h2>
+        </div>
+        <span class="tag-chip">Photos locales</span>
+      </div>
+
+      <div class="photo-grid" id="photoGrid"></div>
+    </section>
+
+    <!-- MOT DU GRAND FRÈRE -->
+    <section class="panel letter-panel">
+      <p class="eyebrow">MOT POUR DORCAS</p>
+      <blockquote class="letter-quote">
+        « Joyeux anniversaire, ma petite sœur Dorcas. Merci d'être cette présence
+        qui apaise et qui élève la maison. On trinque au 1er janvier et à tout ce que tu vas bâtir. »
+      </blockquote>
+      <div class="letter-footer">
+        <span>Avec tout mon soutien</span>
+        <strong>Dr jeff</strong>
+      </div>
+    </section>
+  </main>
+
+  <!-- LIGHTBOX PHOTO -->
+  <div class="lightbox" id="lightbox" hidden>
+    <button class="lightbox-close" id="lightboxClose" type="button" aria-label="Fermer">✕</button>
+    <figure class="lightbox-card">
+      <img id="lightboxImg" src="" alt="" />
+      <figcaption id="lightboxCaption"></figcaption>
+    </figure>
+  </div>
+
+  <script src="dodo.js"></script>
+</body>
+</html>
