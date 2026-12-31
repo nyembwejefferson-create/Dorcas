@@ -1,10 +1,9 @@
 const DORCAS_PHOTOS = [
-  { src: "dodo1.jpg", caption: "Souvenir 01 • Ton sourire du 1er janvier" },
-  { src: "dodo2.jpg", caption: "Souvenir 02 • La fierté de la famille" },
-  { src: "dodo3.jpg", caption: "Souvenir 03 • Toujours élégante" },
-{ src: "dodo4.jpg", caption: "Souvenir 04 • Toujours élégante" },
-{ src: "dodo5.jpg", caption: "Souvenir 05 • Toujours élégante" },
-{ src: "dodo6.jpg", caption: "Souvenir 06 • Toujours élégante" },
+  { src: "dodo1.JPG", caption: "Souvenir 01 • Ton sourire du 1er janvier" },
+  { src: "dodo2.JPG", caption: "Souvenir 02 • La fierté de la famille" },
+  { src: "dodo3.JPG", caption: "Souvenir 03 • Toujours élégante" },
+{ src: "dodo4.JPG", caption: "Souvenir 04 • Toujours élégante" },
+{ src: "dodo5.JPG", caption: "Souvenir 05 • Toujours élégante" }
 
 ];
 
